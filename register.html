@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register Member</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="global-bg"></div>
+<div class="gym-objects">
+<div class="dumbbell"></div>
+<div class="plate"></div>
+<div class="bench"></div>
+<div class="machine"></div>
+</div>
+
+
+<div class="premium-bg"></div>
+
+<section class="register-wrapper">
+
+<form id="registerForm" class="premium-form">
+
+<h1 class="title">Register New Member</h1>
+
+<h2 class="section-title">Personal Details</h2>
+
+<input type="text" id="nameInput" placeholder="Full Name" required>
+<input type="email" id="emailInput" placeholder="Email Address" required>
+<input type="number" id="ageInput" placeholder="Age" required>
+<input type="number" id="heightInput" placeholder="Height (cm)" required>
+<input type="number" id="weightInput" placeholder="Weight (kg)" required>
+
+<select id="genderInput" required>
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<h2 class="section-title">Choose Membership</h2>
+
+<div class="membership-options">
+
+<label class="membership-card">
+<input type="radio" name="membership" value="Basic Plan" required>
+<h3>Basic</h3>
+<span class="info-btn" onclick="showInfo(event,'basic')">ℹ</span>
+</label>
+
+<label class="membership-card">
+<input type="radio" name="membership" value="Premium Plan">
+<h3>Premium</h3>
+<span class="info-btn" onclick="showInfo(event,'premium')">ℹ</span>
+</label>
+
+<label class="membership-card">
+<input type="radio" name="membership" value="Pro Plan">
+<h3>Pro</h3>
+<span class="info-btn" onclick="showInfo(event,'pro')">ℹ</span>
+</label>
+
+</div>
+
+<h2 class="section-title">Custom Workout Plan</h2>
+
+<textarea id="workoutInput" placeholder="Enter workouts (comma separated)"></textarea>
+
+<button class="btn" type="submit">Register Member</button>
+
+</form>
+
+</section>
+
+<div id="popup" class="popup"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
